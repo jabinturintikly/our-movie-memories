@@ -1,1 +1,505 @@
-
+{
+  "movies": [
+    {
+      "id": "4129ef6e-f344-4562-a12d-09e7b81f91c2",
+      "title": "Hulchul",
+      "releaseDate": "2004-11-24",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1sx2-SH8aToah6EMGvJPfvyMa9-EOJt0Q/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Comedy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "accbc33b-cf36-4947-8a59-f9ea99a634d7",
+      "title": "Bhool Chuk Maaf",
+      "releaseDate": "2026-05-23",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1Ho8kock_IIJpedD4rgNgk9ebsbhNzn4M/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Comedy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "08aa1122-68cc-4500-93a6-dbf7d8f11c42",
+      "title": "Toaster",
+      "releaseDate": "2026-04-15",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1TivQw_ATELG5b83wm2hhc8oeQ5Fl5sj-/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Comedy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "6f9f1d71-9759-445f-a86d-95a11f2691f6",
+      "title": "Jeevan Bheema Yojana",
+      "releaseDate": "2026-09-04",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1eULhF_CO6wsrxa2h4hvKCfuxzX5WHGB2/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Comedy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "62cffbb7-03bc-4bd8-a9ed-5a18cb61431c",
+      "title": "Kumbalangi Nights",
+      "releaseDate": "2019-02-07",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/10LWa3unFMV-7-5sOsA7fxFBiqj5ohmYu/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Drama"
+      ],
+      "note": ""
+    },
+    {
+      "id": "971fe971-4bb6-49f4-99f4-01d813a5d11f",
+      "title": "Vicky Vidya Ka Woh Wala Video",
+      "releaseDate": "2024-10-11",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1lEPrvQIMAiqeBgrtCBQVx9xhjfQaPa-W/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Comedy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "fbdf26bb-80bb-4905-a19d-3f88f68ea390",
+      "title": "Happiness (S1)",
+      "releaseDate": "2025-05-30",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1wafoK1vd_PXaRFJ_cybgGAEQiSYcnNxI/view?usp=drive_link",
+      "tags": [
+        "Series"
+      ],
+      "note": ""
+    },
+    {
+      "id": "a183e916-27fd-48a7-b129-a09ff6c36e00",
+      "title": "Gyeongseong Creature (S1-S2)",
+      "releaseDate": "2023-12-22",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1rPEOg4RKVrZw8Cly7IvwLc_D4_Jqy1lL/view?usp=drive_link",
+      "tags": [
+        "Korean",
+        "Series",
+        "Thriller",
+        "Horror"
+      ],
+      "note": ""
+    },
+    {
+      "id": "55390818-aac2-4b5d-8d1c-6e8b747a0292",
+      "title": "All of Us Are Dead (S1)",
+      "releaseDate": "2022-01-28",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1PYOBRTff4eoQ_r7_45129zi6nFFAMGOE/view?usp=drive_link",
+      "tags": [
+        "Korean",
+        "Series",
+        "Horror"
+      ],
+      "note": ""
+    },
+    {
+      "id": "c4bf39dc-498b-4864-b8f9-e006edb2620f",
+      "title": "The Croods 2: A New Age",
+      "releaseDate": "2020-11-25",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1w_PnsBn2OFf8clnPjDHwQBtDCw11p9NA/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "c41d3b76-18cf-492b-8b53-a3d95e09bca1",
+      "title": "Dhurandhar: The Revenge (Part 2)",
+      "releaseDate": "2026-03-19",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1l6I966SAzAPfIjob7hya2qTlJOLkKmML/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Action"
+      ],
+      "note": ""
+    },
+    {
+      "id": "4a06eb94-adbb-400a-9631-0ef9a640f5a2",
+      "title": "Dhurandhar (Part 1)",
+      "releaseDate": "2025-12-05",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1Pwhe5mY-psDQcyAQaVx4uBWmN3BxImC8/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Action"
+      ],
+      "note": ""
+    },
+    {
+      "id": "758f458c-ebe8-4882-b056-7d89c1c2a391",
+      "title": "Ramayana: Part 1",
+      "releaseDate": "2026-11-05",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1mDQOAjlUOjSoOqZcqDcDh5Iw6syeYc8U/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Fantasy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "0eb42870-ac6b-4ad9-bc23-38c708b5f2a7",
+      "title": "Moana 2",
+      "releaseDate": "2024-11-27",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1nxeKvVeztyFSClVN7ddAptyp4N49igDU/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "6b10fa80-573b-4704-b66d-857d3c58fbde",
+      "title": "Moana",
+      "releaseDate": "2016-11-23",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1QW65b3Knx536dtsp45zOrCFt2dJflGyZ/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "f92169e1-0203-48b5-928f-a69acf784258",
+      "title": "The Incredibles 2",
+      "releaseDate": "2018-06-15",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1Me4a0ufp-Fkxqy8TmkQb80dCYBr-z1rO/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "f1bbe5f5-78e1-4238-9e3f-9b98621a83cc",
+      "title": "The Incredibles",
+      "releaseDate": "2004-11-05",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1pA2FNS9B8WfpJSykokr2nWCCdrOt0W7N/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "6cf36e75-fcb9-4a84-9c10-3795dbef2e27",
+      "title": "Jab We Met",
+      "releaseDate": "2007-10-26",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1qkVSCGkqQBQTCmdaBpf3XkDt8lxM9sKD/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "ae4bb242-0412-4067-a2e5-e5e8d487717d",
+      "title": "Kali",
+      "releaseDate": "2016-03-26",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1h8f22us7SQrvVBN2nm8Zsnl_7atlUzu4/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Romance",
+        "Action"
+      ],
+      "note": ""
+    },
+    {
+      "id": "0f73cf3b-a30c-4240-9f3d-f5fafbdfe379",
+      "title": "Dacoit: A Love Story",
+      "releaseDate": "2026-04-10",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/15X02AAymDPGmHyxetzK8aybftSgTeRsi/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "1a995e48-72a7-422c-aebb-64ef680f1a61",
+      "title": "Do Deewane Seher Mein",
+      "releaseDate": "2026-02-20",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1wkyJmajfmOkk32iWahXrDuDddf0t0aRd/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "5f032ec0-f063-46ed-9f85-ebaf816632b9",
+      "title": "Dhadak 2",
+      "releaseDate": "2025-08-01",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/16ulLvgepF7RQk-paB0KjhJ4EyDYEkzCH/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "ba56453e-9df0-4c85-ba9d-742f17238afd",
+      "title": "Daagi",
+      "releaseDate": "2026-03-31",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1p3ACnz1-2xifTTcwtWnKbyrKME0e-22C/view?usp=drive_link",
+      "tags": [
+        "Bangla",
+        "Thriller"
+      ],
+      "note": ""
+    },
+    {
+      "id": "1fa0d8b9-d851-49b8-9b5f-387749f56940",
+      "title": "Dum Laga Ke Haisha",
+      "releaseDate": "2015-02-27",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1PS6jSSVl4O8QTElyrHNPSdWtxUgNVg4H/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "2d17ad4b-6c77-4218-a583-a0072483c6d0",
+      "title": "The Vow",
+      "releaseDate": "2012-02-10",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1bo2BzKXCKK2Ra7_PQ_nXkgU_7i7OYuHG/view?usp=drive_link",
+      "tags": [
+        "English (Hollywood)",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "641a4bfc-c5ad-40e5-a825-e5173aa66d75",
+      "title": "Send Help",
+      "releaseDate": "2026-01-30",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1gwNajh8ZDmSy71MRjMjix2uvWn-9h5V9/view?usp=drive_link",
+      "tags": [
+        "English (Hollywood)",
+        "Thriller"
+      ],
+      "note": ""
+    },
+    {
+      "id": "3cf48412-a98d-4510-b4ca-f4251e530af4",
+      "title": "Baththa",
+      "releaseDate": "2026-10-01",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/13DYuVfUCKlrhNClzFIUNhWosL1Sw9lq7/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Drama"
+      ],
+      "note": ""
+    },
+    {
+      "id": "40515b39-4093-45b8-9cda-e3051c13aa35",
+      "title": "Tu Yaa Main",
+      "releaseDate": "2026-02-13",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1lqxEM9Y4znFQydju5u9nZcYN9gp9PkzT/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Thriller"
+      ],
+      "note": ""
+    },
+    {
+      "id": "5470a2eb-cc60-4e47-a363-bc071a73779e",
+      "title": "Meiyazhagan",
+      "releaseDate": "2024-09-27",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1hMdl7fMVPRk6uAOAKg3UR7AmP2PZsx2r/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Drama"
+      ],
+      "note": ""
+    },
+    {
+      "id": "a84cbd48-dfd2-4e90-8176-79771b914ca6",
+      "title": "Utshob",
+      "releaseDate": "2025-06-07",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1Y3-ThPWH4s-HskQsHUJHmjCCYsPutn5C/view?usp=drive_link",
+      "tags": [
+        "Bangla",
+        "Drama"
+      ],
+      "note": ""
+    },
+    {
+      "id": "d53a7bae-3724-48aa-aa51-a18c4d96e9f8",
+      "title": "Domm",
+      "releaseDate": "2026-03-21",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1oRMRbgmWHd4N21FMa6Q6XNfD4xPmSn9x/view?usp=drive_link",
+      "tags": [
+        "Bangla"
+      ],
+      "note": ""
+    },
+    {
+      "id": "00578a63-3b62-4c34-81de-b78618e97649",
+      "title": "Bonolota Express",
+      "releaseDate": "2026-03-21",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1naV05kU-Y4uToAqJxgQACUIMe4Oqt2p3/view?usp=drive_link",
+      "tags": [
+        "Bangla"
+      ],
+      "note": ""
+    },
+    {
+      "id": "26bb33da-8f9b-4fbd-b018-84208ac8f2ef",
+      "title": "Finding Nemo",
+      "releaseDate": "2003-05-30",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/12oA84p2ee1U5ltaoKpXZW12nvzRX2dpq/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "aeb0e428-465c-4a76-8805-d8908b0d6e8b",
+      "title": "Saiyaara",
+      "releaseDate": "2025-07-18",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1Ei0mCIHeSQiOjtsAg-SKpvXEc6qhdl8B/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Romance"
+      ],
+      "note": "Our favorite movie!"
+    },
+    {
+      "id": "fbaa9ad3-de0d-4ed7-a190-09c8aa46a15a",
+      "title": "Gatta Kusthi",
+      "releaseDate": "2022-12-02",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1umaMnn7wrK9xCDUkPyjx8kPtKCKxMVrO/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Romance"
+      ],
+      "note": ""
+    },
+    {
+      "id": "494c0200-e2a3-40a4-ba34-dfedf633221d",
+      "title": "The Croods",
+      "releaseDate": "2013-03-13",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1uTqNVW2__zwHIYnc1eCu1-tK1dY9t5B2/view?usp=drive_link",
+      "tags": [
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "9277a0e4-c5a0-4156-a176-562edf1996bb",
+      "title": "Khosla ka Ghosla",
+      "releaseDate": "2006-09-22",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1sQsZ_RrohHslIv3X2who_zwT9sdpWmbl/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Comedy",
+        "Drama"
+      ],
+      "note": ""
+    },
+    {
+      "id": "c4e2192e-0f76-491a-9c9f-f0b74b10a602",
+      "title": "I, Nobody",
+      "releaseDate": "2026-07-09",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1I2RoJAKKXVfleTclhsypexS8N1HzRxKk/view?usp=drive_link",
+      "tags": [
+        "South Indian",
+        "Action",
+        "Thriller"
+      ],
+      "note": ""
+    },
+    {
+      "id": "c5b0eb42-9830-4a3d-a5a9-4ae0bc1efb6a",
+      "title": "Last Man in Tower",
+      "releaseDate": "2026-09-11",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1i1qAo6rp2mCypLOu2jOisec9CZuIoYGC/view?usp=drive_link",
+      "tags": [
+        "Hindi (Bollywood)",
+        "Drama",
+        "Thriller"
+      ],
+      "note": ""
+    },
+    {
+      "id": "6ce70c94-102d-4175-8c79-11762f7254e0",
+      "title": "Rio",
+      "releaseDate": "2011-04-15",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1PWQHEFj3a7e9eeLkoNCZ14BzheEPEQJV/view?usp=drive_link",
+      "tags": [
+        "English (Hollywood)",
+        "Animated"
+      ],
+      "note": ""
+    },
+    {
+      "id": "40ad0427-133c-4f5a-a214-84c8eece6b75",
+      "title": "Wicker",
+      "releaseDate": "2026-10-23",
+      "watchedDate": "2026-12-24",
+      "poster": "https://drive.google.com/file/d/1jpeF6WL-TlnrajsmMXPsoXfkt-X6-HHj/view?usp=drive_link",
+      "tags": [
+        "English (Hollywood)",
+        "Fantasy"
+      ],
+      "note": ""
+    },
+    {
+      "id": "90c8b2f7-66cc-4e33-8588-ed05fb31db83",
+      "title": "Borbaad",
+      "releaseDate": "2025-03-31",
+      "watchedDate": "",
+      "poster": "https://drive.google.com/file/d/1Q4hyPdkJrvDxdqdDq5bs2z6ake6JvtG6/view?usp=sharing",
+      "tags": [
+        "Bangla",
+        "Action"
+      ],
+      "note": "First movie to see at Star Cineplex Basundhara."
+    }
+  ]
+}
